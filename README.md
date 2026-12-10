@@ -6,7 +6,7 @@ Game recording, instant replay of the last minute with one key, screenshots, tri
 
 ## التحميل / Download
 
-[ReplayClutch-1.2.1.zip](ReplayClutch-1.2.1.zip) → **Download raw**، فك الضغط، وافتح `ReplayClutch.exe`.
+[ReplayClutch-1.3.1.zip](ReplayClutch-1.3.1.zip) → **Download raw**، فك الضغط، وافتح `ReplayClutch.exe`.
 
 - Windows 10 أو 11، 64 بت.
 - البرنامج لسه مش موقّع رقميًا، فممكن ويندوز يقول "Windows protected your PC". لو نزلته من هنا: More info ثم Run anyway. متقفلش حماية جهازك.
@@ -21,3 +21,5 @@ It runs as a free trial. The full version needs an activation key for your PC: o
 ## FFmpeg
 
 The zip includes an unmodified LGPL v3 build of FFmpeg in `engine\`, with its licence and source links in `engine\README-FFmpeg.txt`.
+
+الأسعار والشراء / Prices and buying: https://1david831.github.io
